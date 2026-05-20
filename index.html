@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemia Techniczna Warszawa – Przedstawiciel 7d'Armor | Jan Kowalski</title>
+<meta name="description" content="Dystrybucja chemii technicznej 7d'Armor w Polsce. Smary, środki NDT, odtłuszczacze, preparaty antykorozyjne dla przemysłu. Doradztwo i oferta handlowa – zadzwoń!">
+<meta name="keywords" content="chemia techniczna, 7d Armor, smary przemysłowe, środki NDT, badania nieniszczące, odtłuszczacze, preparaty antykorozyjne, chemia przemysłowa Warszawa, dystrybutor chemii technicznej">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Jan Kowalski – Przedstawiciel Handlowy 7d'Armor">
+<link rel="canonical" href="https://www.twojadomena.pl/">
+<!-- Open Graph -->
+<meta property="og:title" content="Chemia Techniczna – Przedstawiciel 7d'Armor | Jan Kowalski">
+<meta property="og:description" content="Profesjonalna dystrybucja chemii technicznej 7d'Armor. Smary, NDT, odtłuszczacze, preparaty antykorozyjne. Doradztwo dla firm przemysłowych w całej Polsce.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<!-- Schema.org structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jan Kowalski",
+  "jobTitle": "Przedstawiciel Handlowy",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "7d'Armor Sp. z o.o.",
+    "url": "https://www.7darmor.pl"
+  },
+  "description": "Dystrybucja i doradztwo w zakresie chemii technicznej 7d'Armor dla firm przemysłowych w Polsce.",
+  "areaServed": "Polska",
+  "knowsAbout": ["chemia techniczna", "smary przemysłowe", "badania nieniszczące NDT", "preparaty antykorozyjne", "środki odtłuszczające"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+:root{
+  --red:#c8321a;
+  --red-dark:#a0270f;
+  --red-mid:#d94426;
+  --red-light:#e8573f;
+  --white:#ffffff;
+  --off:#fafafa;
+  --gray-light:#f0f0f0;
+  --gray:#e0e0e0;
+  --text:#1a1a1a;
+  --muted:#666;
+  --border:#ddd;
+}
+
+html{scroll-behavior:smooth;}
+body{font-family:'Source Sans 3',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:var(--red);
+  height:60px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 3rem;
+  box-shadow:0 2px 12px rgba(0,0,0,0.25);
+}
+
+.nav-logo{
+  display:flex;align-items:center;gap:0.6rem;
+  text-decoration:none;
+}
+.nav-logo-badge{
+  background:var(--white);
+  color:var(--red);
+  font-family:'Rajdhani',sans-serif;
+  font-weight:700;font-size:1.05rem;
+  padding:0.3rem 0.7rem;
+  letter-spacing:0.05em;
+  border-radius:2px;
+}
+.nav-logo-text{
+  color:var(--white);
+  font-family:'Rajdhani',sans-serif;
+  font-weight:600;font-size:1.05rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+}
+
+.nav-links{display:flex;align-items:center;gap:1.8rem;list-style:none;}
+.nav-links a{
+  color:rgba(255,255,255,0.75);text-decoration:none;
+  font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;
+  transition:color 0.2s, border-bottom-color 0.2s;
+  padding-bottom:3px;
+  border-bottom:2px solid transparent;
+}
+.nav-links a:hover{color:#fff;border-bottom-color:rgba(255,255,255,0.4);}
+.nav-links a.active{color:#fff;border-bottom-color:#fff;}
+.nav-cta{
+  background:var(--white) !important;
+  color:var(--red) !important;
+  padding:0.4rem 1.1rem;
+  border-radius:2px;
+  font-weight:600 !important;
+  transition:background 0.2s !important;
+  border-bottom:none !important;
+}
+.nav-cta:hover{background:rgba(255,255,255,0.88) !important;}
+.nav-cta.active{background:rgba(255,255,255,0.92) !important;border-bottom:none !important;}
+
+/* hamburger */
+.nav-hamburger{
+  display:none;flex-direction:column;justify-content:center;gap:5px;
+  cursor:pointer;padding:4px;background:none;border:none;
+}
+.nav-hamburger span{
+  display:block;width:22px;height:2px;background:#fff;
+  border-radius:2px;transition:transform 0.3s,opacity 0.3s;
+}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-hamburger.open span:nth-child(2){opacity:0;}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* mobile menu */
+.nav-mobile{
+  display:none;
+  position:fixed;top:60px;left:0;right:0;
+  background:var(--red-dark);
+  flex-direction:column;
+  padding:0.8rem 0;
+  z-index:99;
+  box-shadow:0 4px 20px rgba(0,0,0,0.3);
+}
+.nav-mobile.open{display:flex;}
+.nav-mobile a{
+  color:rgba(255,255,255,0.85);text-decoration:none;
+  font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;
+  padding:0.9rem 2rem;border-bottom:1px solid rgba(255,255,255,0.06);
+  transition:background 0.15s,color 0.15s;
+}
+.nav-mobile a:hover{background:rgba(255,255,255,0.06);color:#fff;}
+.nav-mobile a.active{color:#fff;background:rgba(255,255,255,0.08);}
+.nav-mobile a:last-child{
+  border-bottom:none;color:var(--red);background:#fff;
+  margin:0.8rem 1.5rem 0;border-radius:2px;text-align:center;font-weight:600;
+}
+
+/* ── HERO ── */
+#hero{
+  min-height:100vh;
+  background:var(--red);
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  overflow:hidden;
+  padding-top:60px;
+}
+
+.hero-pattern{
+  position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(
+    -45deg,rgba(255,255,255,0.04) 0,rgba(255,255,255,0.04) 1px,
+    transparent 0,transparent 50%
+  );
+  background-size:18px 18px;
+}
+
+.hero-curve{
+  position:absolute;
+  right:-80px;bottom:-80px;
+  width:500px;height:500px;
+  border-radius:50%;
+  background:rgba(0,0,0,0.12);
+  pointer-events:none;
+}
+
+.hero-left{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:4rem 3rem 4rem 3.5rem;
+}
+
+.hero-tag{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  background:rgba(255,255,255,0.15);
+  border:1px solid rgba(255,255,255,0.3);
+  color:#fff;
+  padding:0.3rem 0.9rem;
+  font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;
+  width:fit-content;margin-bottom:1.5rem;
+  border-radius:2px;
+  animation:fadeUp 0.6s ease both;
+}
+
+h1{
+  font-family:'Rajdhani',sans-serif;
+  font-size:clamp(2.8rem,5vw,4.8rem);
+  font-weight:700;
+  color:#fff;
+  line-height:0.95;
+  letter-spacing:0.02em;
+  text-transform:uppercase;
+  margin-bottom:1.2rem;
+  animation:fadeUp 0.6s 0.1s ease both;
+}
+
+.hero-role{
+  font-family:'Rajdhani',sans-serif;
+  font-size:1rem;font-weight:600;
+  color:rgba(255,255,255,0.75);
+  letter-spacing:0.18em;text-transform:uppercase;
+  margin-bottom:1.8rem;
+  animation:fadeUp 0.6s 0.15s ease both;
+}
+
+.hero-desc{
+  color:rgba(255,255,255,0.82);
+  font-size:1.02rem;line-height:1.75;font-weight:300;
+  max-width:440px;margin-bottom:2.2rem;
+  animation:fadeUp 0.6s 0.2s ease both;
+}
+
+.hero-btns{
+  display:flex;gap:0.8rem;flex-wrap:wrap;
+  animation:fadeUp 0.6s 0.28s ease both;
+}
+
+.btn-white{
+  background:#fff;color:var(--red);
+  padding:0.78rem 1.8rem;text-decoration:none;
+  font-size:0.85rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;
+  border-radius:2px;transition:background 0.2s,transform 0.15s;
+}
+.btn-white:hover{background:rgba(255,255,255,0.9);transform:translateY(-2px);}
+
+.btn-outline-w{
+  border:1px solid rgba(255,255,255,0.5);
+  color:#fff;padding:0.78rem 1.8rem;text-decoration:none;
+  font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;
+  border-radius:2px;transition:border-color 0.2s,background 0.2s;
+}
+.btn-outline-w:hover{border-color:#fff;background:rgba(255,255,255,0.08);}
+
+.hero-contacts{
+  display:flex;gap:1.8rem;margin-top:2.5rem;
+  padding-top:1.8rem;border-top:1px solid rgba(255,255,255,0.15);
+  animation:fadeUp 0.6s 0.35s ease both;
+}
+.hero-contact-link{
+  display:flex;align-items:center;gap:0.5rem;
+  color:rgba(255,255,255,0.75);font-size:0.88rem;
+  text-decoration:none;transition:color 0.2s;
+}
+.hero-contact-link:hover{color:#fff;}
+
+/* hero right – decorative */
+.hero-right{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-right-inner{
+  position:relative;z-index:1;text-align:center;
+}
+.hero-logo-big{
+  display:flex;align-items:center;justify-content:center;flex-direction:column;
+  gap:1rem;
+}
+.hlb-badge{
+  background:#fff;
+  padding:0.8rem 2.2rem;
+  border-radius:4px;
+  display:inline-block;
+  box-shadow:0 8px 40px rgba(0,0,0,0.15);
+}
+.hlb-badge-text{
+  font-family:'Rajdhani',sans-serif;
+  font-size:2.6rem;font-weight:700;
+  color:var(--red);
+  letter-spacing:0.05em;
+  line-height:1;
+}
+.hlb-sub{
+  color:rgba(255,255,255,0.6);
+  font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;
+  margin-top:0.5rem;
+}
+.hero-circles{
+  position:absolute;inset:0;pointer-events:none;
+}
+.hero-circles span{
+  position:absolute;border-radius:50%;
+  border:1px solid rgba(255,255,255,0.08);
+}
+.hero-circles span:nth-child(1){width:400px;height:400px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.hero-circles span:nth-child(2){width:280px;height:280px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.hero-circles span:nth-child(3){width:160px;height:160px;top:50%;left:50%;transform:translate(-50%,-50%);}
+
+/* ── SECTIONS ── */
+section{padding:5rem 3.5rem;}
+
+.s-tag{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--red);font-weight:600;margin-bottom:0.6rem;
+}
+.s-tag::before{content:'';display:inline-block;width:18px;height:2px;background:var(--red);}
+
+h2{
+  font-family:'Rajdhani',sans-serif;
+  font-size:clamp(1.8rem,3.5vw,2.8rem);
+  font-weight:700;color:var(--text);
+  letter-spacing:0.03em;text-transform:uppercase;line-height:1.05;
+}
+.s-desc{color:var(--muted);font-size:1rem;font-weight:300;line-height:1.7;margin-top:0.6rem;max-width:560px;}
+
+/* ── O MNIE ── */
+#o-mnie{background:var(--off);}
+
+.about-grid{
+  display:grid;grid-template-columns:280px 1fr;gap:3.5rem;align-items:start;
+  margin-top:2.5rem;
+}
+
+.vcard{
+  background:var(--red);
+  border-radius:3px;overflow:hidden;
+  box-shadow:0 4px 24px rgba(200,50,26,0.25);
+}
+.vcard-top{
+  background:var(--red-dark);
+  padding:1.8rem;
+  text-align:center;
+}
+.vcard-avatar{
+  width:72px;height:72px;
+  background:rgba(255,255,255,0.15);
+  border:3px solid rgba(255,255,255,0.3);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.8rem;margin:0 auto 1rem;
+}
+.vcard-name{
+  font-family:'Rajdhani',sans-serif;
+  font-size:1.25rem;font-weight:700;color:#fff;
+  text-transform:uppercase;letter-spacing:0.05em;
+}
+.vcard-role{font-size:0.72rem;color:rgba(255,255,255,0.65);letter-spacing:0.12em;text-transform:uppercase;margin-top:0.2rem;}
+.vcard-body{padding:1.5rem;}
+.vcard-row{margin-bottom:1rem;}
+.vcard-lbl{font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:0.15rem;}
+.vcard-val{font-size:0.88rem;color:#fff;}
+.vcard-val a{color:rgba(255,255,255,0.9);text-decoration:none;}
+.vcard-val a:hover{text-decoration:underline;}
+.vcard-divider{height:1px;background:rgba(255,255,255,0.12);margin:1rem 0;}
+
+.about-text p{
+  color:var(--muted);font-size:1rem;line-height:1.8;font-weight:300;
+  margin-bottom:1.1rem;
+}
+
+.stats-row{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+}
+.stat-box{
+  background:#fff;border:1px solid var(--gray);border-top:3px solid var(--red);
+  padding:1.2rem;text-align:center;border-radius:2px;
+}
+.stat-num{
+  font-family:'Rajdhani',sans-serif;
+  font-size:1.8rem;font-weight:700;color:var(--red);line-height:1;
+}
+.stat-lbl{font-size:0.72rem;color:var(--muted);margin-top:0.3rem;line-height:1.3;}
+
+/* ── PRODUKTY ── */
+#produkty{background:#fff;}
+
+.prod-intro{margin-bottom:2.5rem;}
+
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:1px;
+  background:var(--gray);
+  border:1px solid var(--gray);
+}
+
+.prod-card{
+  background:#fff;
+  padding:1.6rem;
+  position:relative;
+  transition:background 0.18s;
+  cursor:default;
+}
+.prod-card:hover{background:var(--off);}
+.prod-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--red);transform:scaleX(0);transform-origin:left;
+  transition:transform 0.25s ease;
+}
+.prod-card:hover::before{transform:scaleX(1);}
+
+.prod-cat{
+  font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--red);font-weight:600;margin-bottom:0.6rem;
+}
+.prod-name{
+  font-family:'Rajdhani',sans-serif;
+  font-size:1rem;font-weight:700;color:var(--text);
+  text-transform:uppercase;letter-spacing:0.03em;
+  margin-bottom:0.5rem;line-height:1.2;
+}
+.prod-desc{font-size:0.82rem;color:var(--muted);line-height:1.6;font-weight:300;}
+
+/* ── BRANŻE ── */
+#branze{background:var(--red);}
+#branze h2{color:#fff;}
+#branze .s-tag{color:rgba(255,255,255,0.7);}
+#branze .s-tag::before{background:rgba(255,255,255,0.5);}
+#branze .s-desc{color:rgba(255,255,255,0.65);}
+
+.branze-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:rgba(0,0,0,0.15);border:1px solid rgba(0,0,0,0.15);
+  margin-top:2.5rem;
+}
+.branza-card{
+  background:var(--red-mid);
+  padding:2rem;
+  transition:background 0.18s;
+}
+.branza-card:hover{background:var(--red-light);}
+.branza-icon{font-size:1.8rem;margin-bottom:0.8rem;}
+.branza-name{
+  font-family:'Rajdhani',sans-serif;
+  font-size:1rem;font-weight:700;color:#fff;
+  text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.4rem;
+}
+.branza-desc{font-size:0.82rem;color:rgba(255,255,255,0.6);line-height:1.6;font-weight:300;}
+
+/* ── KONTAKT ── */
+#kontakt{background:var(--off);}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;margin-top:2.5rem;}
+
+.contact-cards{display:flex;flex-direction:column;gap:1rem;}
+.contact-card{
+  background:#fff;
+  border:1px solid var(--border);
+  display:flex;align-items:flex-start;gap:1rem;
+  padding:1.2rem;
+  border-radius:2px;
+  transition:box-shadow 0.2s;
+}
+.contact-card:hover{box-shadow:0 4px 20px rgba(200,50,26,0.1);}
+.cc-icon{
+  width:42px;height:42px;flex-shrink:0;
+  background:var(--red);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;border-radius:2px;
+}
+.cc-lbl{font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem;font-weight:600;}
+.cc-val{font-size:0.95rem;color:var(--text);}
+.cc-val a{color:var(--red);text-decoration:none;}
+.cc-val a:hover{text-decoration:underline;}
+
+/* FORM */
+.contact-form{
+  background:#fff;
+  border:1px solid var(--border);
+  border-top:3px solid var(--red);
+  padding:2rem;border-radius:2px;
+}
+.form-title{
+  font-family:'Rajdhani',sans-serif;
+  font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;
+  color:var(--text);margin-bottom:1.5rem;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;margin-bottom:0.8rem;}
+.fg{display:flex;flex-direction:column;gap:0.3rem;margin-bottom:0.8rem;}
+.fg label{font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.fg input,.fg textarea,.fg select{
+  background:var(--off);border:1px solid var(--border);color:var(--text);
+  padding:0.7rem 0.9rem;font-family:'Source Sans 3',sans-serif;
+  font-size:0.9rem;outline:none;transition:border-color 0.2s;border-radius:2px;
+}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--red);}
+.fg textarea{resize:vertical;min-height:110px;}
+.fg select option{background:#fff;}
+.form-submit{
+  width:100%;background:var(--red);color:#fff;border:none;
+  padding:0.85rem;font-family:'Source Sans 3',sans-serif;
+  font-size:0.85rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;
+  cursor:pointer;border-radius:2px;transition:background 0.2s;margin-top:0.3rem;
+}
+.form-submit:hover{background:var(--red-dark);}
+.form-ok{
+  display:none;background:#ecf8ef;border:1px solid #a8d5b0;color:#2d6a3f;
+  padding:0.8rem;font-size:0.87rem;text-align:center;margin-top:0.6rem;border-radius:2px;
+}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--red-dark);
+  border-top:3px solid var(--red);
+  padding:1.8rem 3.5rem;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+}
+.footer-brand{display:flex;align-items:center;gap:0.7rem;}
+.fbadge{background:#fff;color:var(--red);font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.9rem;padding:0.25rem 0.5rem;border-radius:2px;}
+.fname{font-family:'Rajdhani',sans-serif;font-size:0.9rem;font-weight:600;color:rgba(255,255,255,0.65);letter-spacing:0.1em;text-transform:uppercase;}
+.footer-copy{font-size:0.72rem;color:rgba(255,255,255,0.4);}
+.footer-links{display:flex;gap:1.2rem;}
+.footer-links a{font-size:0.72rem;color:rgba(255,255,255,0.35);text-decoration:none;transition:color 0.2s;}
+.footer-links a:hover{color:rgba(255,255,255,0.7);}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity 0.55s ease,transform 0.55s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ── MOBILE ── */
+@media(max-width:900px){
+  nav{padding:0 1.2rem;}
+  .nav-links{display:none;}
+  .nav-hamburger{display:flex;}
+  section{padding:3rem 1.2rem;}
+  #hero{grid-template-columns:1fr;min-height:auto;}
+  .hero-left{padding:3.5rem 1.2rem 2.5rem;}
+  .hero-right{display:none;}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:2rem;}
+  .stats-row{grid-template-columns:1fr 1fr;}
+  .branze-grid{grid-template-columns:1fr 1fr;}
+  footer{padding:1.5rem 1.2rem;flex-direction:column;align-items:flex-start;}
+}
+@media(max-width:600px){
+  .branze-grid,.form-row{grid-template-columns:1fr;}
+  .stats-row{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">
+    <span class="nav-logo-badge">7D</span>
+    <span class="nav-logo-text">d'Armor</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#o-mnie" data-section="o-mnie">O mnie</a></li>
+    <li><a href="#produkty" data-section="produkty">Produkty</a></li>
+    <li><a href="#branze" data-section="branze">Branże</a></li>
+    <li><a href="#kontakt" class="nav-cta" data-section="kontakt">Kontakt</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="nav-mobile" id="mobileMenu">
+  <a href="#o-mnie" onclick="closeMenu()" data-mob="o-mnie">O mnie</a>
+  <a href="#produkty" onclick="closeMenu()" data-mob="produkty">Produkty</a>
+  <a href="#branze" onclick="closeMenu()" data-mob="branze">Branże</a>
+  <a href="#kontakt" onclick="closeMenu()" data-mob="kontakt">Kontakt</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-curve"></div>
+  <div class="hero-left">
+    <div class="hero-tag" id="hero-tag">Przedstawiciel Handlowy 7d'Armor</div>
+    <h1 id="hero-name">Jan<br>Kowalski</h1>
+    <div class="hero-role" id="hero-role">Dystrybucja chemii technicznej – Polska</div>
+    <p class="hero-desc" id="hero-desc">Profesjonalny doradca i dystrybutor produktów chemii technicznej 7d'Armor. Smary przemysłowe, preparaty NDT, środki odtłuszczające i antykorozyjne dla firm w całej Polsce – szybka wycena i wsparcie techniczne.</p>
+    <div class="hero-btns">
+      <a href="#kontakt" class="btn-white">Skontaktuj się</a>
+      <a href="#produkty" class="btn-outline-w">Zobacz produkty</a>
+    </div>
+    <div class="hero-contacts">
+      <a href="tel:+48000000000" class="hero-contact-link">
+        <span>📞</span><span id="hero-phone">+48 000 000 000</span>
+      </a>
+      <a href="mailto:jan@7darmor.pl" class="hero-contact-link">
+        <span>✉️</span><span id="hero-email">jan@7darmor.pl</span>
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-circles">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="hero-right-inner">
+      <div class="hero-logo-big">
+        <div class="hlb-badge">
+          <div class="hlb-badge-text">7 d'Armor<sup style="font-size:1rem">®</sup></div>
+        </div>
+        <div class="hlb-sub">Chemia techniczna</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O MNIE -->
+<section id="o-mnie" aria-label="O mnie – dystrybutor chemii technicznej 7d'Armor">
+  <div class="reveal">
+    <div class="s-tag">O mnie</div>
+    <h2 id="about-h">Dystrybutor chemii technicznej 7d'Armor</h2>
+    <p class="s-desc" id="about-sub">Profesjonalne doradztwo i dystrybucja chemii przemysłowej – smary, NDT, odtłuszczacze, preparaty antykorozyjne dla firm w Polsce.</p>
+  </div>
+  <div class="about-grid">
+    <div class="vcard reveal">
+      <div class="vcard-top">
+        <div class="vcard-avatar">👤</div>
+        <div class="vcard-name" id="vc-name">Jan Kowalski</div>
+        <div class="vcard-role" id="vc-role">Przedstawiciel handlowy</div>
+      </div>
+      <div class="vcard-body">
+        <div class="vcard-row">
+          <div class="vcard-lbl">Firma</div>
+          <div class="vcard-val">7d'Armor Sp. z o.o.</div>
+        </div>
+        <div class="vcard-divider"></div>
+        <div class="vcard-row">
+          <div class="vcard-lbl">Obszar</div>
+          <div class="vcard-val" id="vc-area">Polska / cały kraj</div>
+        </div>
+        <div class="vcard-divider"></div>
+        <div class="vcard-row">
+          <div class="vcard-lbl">Telefon</div>
+          <div class="vcard-val"><a href="tel:+48000000000" id="vc-phone">+48 000 000 000</a></div>
+        </div>
+        <div class="vcard-divider"></div>
+        <div class="vcard-row">
+          <div class="vcard-lbl">Email</div>
+          <div class="vcard-val"><a href="mailto:jan@7darmor.pl" id="vc-email">jan@7darmor.pl</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="about-text">
+        <p id="about-p1">Zajmuję się dystrybucją i doradztwem technicznym w zakresie profesjonalnej chemii technicznej 7d'Armor na terenie całej Polski. Pomagam firmom przemysłowym dobrać właściwe preparaty – od smarów i olejów, przez środki do badań nieniszczących NDT, po odtłuszczacze i środki antykorozyjne.</p>
+        <p id="about-p2">Współpracuję z zakładami produkcyjnymi, firmami spawalniczymi, laboratoriami NDT, energetyką oraz służbami utrzymania ruchu. Oferuję szybką wycenę, doradztwo w doborze preparatu i bezpośredni kontakt handlowy – bez pośredników.</p>
+        <p id="about-p3">Portfolio 7d'Armor obejmuje ponad 17 rodzin produktów – dzięki temu jestem w stanie zaproponować rozwiązanie do każdego problemu technicznego: smarowanie w wysokich temperaturach, ochrona antykorozyjna metali, czyszczenie i odtłuszczanie maszyn, badania penetrantowe i magnetyczno-proszkowe.</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-num" id="st-1">17</div>
+          <div class="stat-lbl" id="st-1l">Rodzin produktów</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="st-2">B2B</div>
+          <div class="stat-lbl" id="st-2l">Obsługa firm</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="st-3">NDT</div>
+          <div class="stat-lbl" id="st-3l">Specjalizacja</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="st-4">24h</div>
+          <div class="stat-lbl" id="st-4l">Czas odpowiedzi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUKTY -->
+<section id="produkty" aria-label="Produkty chemii technicznej 7d'Armor">
+  <div class="prod-intro reveal">
+    <div class="s-tag">Asortyment</div>
+    <h2 id="prod-h">Chemia techniczna 7d'Armor – produkty</h2>
+    <p class="s-desc" id="prod-sub">Pełna gama profesjonalnej chemii przemysłowej: smary, środki NDT, odtłuszczacze, preparaty antykorozyjne i więcej. Skontaktuj się po indywidualną ofertę i cennik dla Twojej firmy.</p>
+  </div>
+  <div class="products-grid">
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Badania nieniszczące (NDT)</div>
+      <div class="prod-name" id="p1n">Preparaty do badań nieniszczących</div>
+      <div class="prod-desc" id="p1d">Penetranty fluorescencyjne (HM 604), wywoływacze magnetyczno-proszkowe (B 101–B 105), suche wywoływacze NDT (D-90G) i pełne systemy do kontroli penetrantowej i magnetycznej.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Smary i ochrona</div>
+      <div class="prod-name" id="p2n">Smary i oleje techniczne</div>
+      <div class="prod-desc" id="p2d">ALBRIF – smar zapobiegający zatarciom w wysokiej temperaturze, ALBRIF 650 – pasta montażowa z aluminium, CARLIM – smar dla przemysłu spożywczego, CARLITH – olej smarowy z litem i wapniem, CARMOS 2 – smar z dwusiarczkiem molibdenu.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Środki przeciw zatarciom</div>
+      <div class="prod-name" id="p3n">Preparaty montażowe i przeciwzatarciowe</div>
+      <div class="prod-desc" id="p3d">DEVAX – płyn odblokowujący z PTFE, DEVIT – 6-funkcyjny środek zapobiegający zatarciom, CARTEFF – smar odporny na ekstremalne ciśnienia dla przemysłu spożywczego (atest PZH).</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Czyszczenie i odtłuszczanie</div>
+      <div class="prod-name" id="p4n">Środki odtłuszczające i czyszczące</div>
+      <div class="prod-desc" id="p4d">7 INNOV ACTIV – alkaliczny preparat czyszcząco-odtłuszczający, 7INNOV MULTI – uniwersalny środek czyszczący, D TERP+ – emulgujący preparat do odtłuszczania silników, DECAP GRIL – środek czyszczący przypalone tłuszcze.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Środki rozpuszczalnikowe</div>
+      <div class="prod-name" id="p5n">Rozpuszczalniki techniczne</div>
+      <div class="prod-desc" id="p5d">Profesjonalne rozpuszczalniki i rozcieńczalniki techniczne do czyszczenia i odtłuszczania powierzchni metalowych i przemysłowych.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Ochrona antykorozyjna</div>
+      <div class="prod-name" id="p6n">Środki pokrywające i antykorozyjne</div>
+      <div class="prod-desc" id="p6d">GALVAL – środek do galwanizacji na zimno, CONVEROX – przetwornik rdzy, DECALINOX – środek do usuwania tlenków i renowacji aluminium oraz stali nierdzewnej, DEPHOXE – środek usuwający rdzę i trawiący.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Usuwanie osadów i farb</div>
+      <div class="prod-name" id="p7n">Preparaty kwasowe i zmywacze</div>
+      <div class="prod-desc" id="p7d">CALTRIX / DECATRIX – silne środki do usuwania kamienia i wapnia, DETARTRAL NT – bezpieczny środek do usuwania kamienia z kanalizacji wody pitnej, DK GREEN PŁYN/ŻEL – bezchlorowe środki do usuwania farb, DKAP VERT – preparat do usuwania farb i graffiti.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Kleje i uszczelniacze</div>
+      <div class="prod-name" id="p8n">Kleje techniczne i uszczelniacze</div>
+      <div class="prod-desc" id="p8d">COLCYA GEL – klej cyjanoakrylowy do różnych powierzchni, COLTOU – dwuskładnikowy klej metylometakrylowy, ETANCH 4 – beztlenowy środek klejący 4w1, DOUBLE FIX – dwustronna taśma o dużej przyczepności.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Higiena rąk</div>
+      <div class="prod-name" id="p9n">Produkty do higieny rąk</div>
+      <div class="prod-desc" id="p9d">CLINGET – ściereczki impregnowane do czyszczenia rąk, przedmiotów i powierzchni. GELAGRUM 2 – żel z czynnikiem ścierającym do mycia rąk bez rozpuszczalników, o wysokiej wydajności.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Środki pochłaniające</div>
+      <div class="prod-name" id="p10n">Absorbenty i pochłaniacze</div>
+      <div class="prod-desc" id="p10d">DRISOL S – super pochłaniacz przeciwpoślizgowy i czyszczący, ELCOSORB – nowoczesny pochłaniacz węglowodorów w wodzie i na ziemi, COTONSORB – absorbent na bazie bawełny do węglowodorów.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Wykrywanie i kontrola</div>
+      <div class="prod-name" id="p11n">Środki specjalne i detekcja</div>
+      <div class="prod-desc" id="p11d">FUITE 7 – detektor przecieków, ADHER 7 – preparat zwiększający przyczepność do pasów napędowych i taśm, BRILCREM VG – krem do polerowania i renowacji metali, GLISS TECH – środek ułatwiający wyjmowanie z formy.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Środki zapachowe</div>
+      <div class="prod-name" id="p12n">Neutralizatory zapachów</div>
+      <div class="prod-desc" id="p12d">BACTIFOR – neutralizacja zapachów i higiena miejsc publicznych na bazie roślinnej, AIR PUR – środek pochłaniający i eliminujący nieprzyjemne zapachy, ATMOS – odświeżacz powietrza, DEOSANE NG CITRON – zapachowy środek czyszczący.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Higiena miejsc publicznych</div>
+      <div class="prod-name" id="p13n">Środki do higieny obiektów</div>
+      <div class="prod-desc" id="p13d">Kompleksowa gama środków do utrzymania czystości i higieny w obiektach przemysłowych, biurach i miejscach publicznych.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Myjki biologiczne</div>
+      <div class="prod-name" id="p14n">Produkty do myjki OCEAN WAVE</div>
+      <div class="prod-desc" id="p14d">GREEN CLEAN – roztwór czyszczący gotowy do użycia do myjki biologicznej, GREEN TABS – skoncentrowane mikroorganizmy do myjki OCEAN WAVE. Ekologiczny system mycia części.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Spawalnictwo</div>
+      <div class="prod-name" id="p15n">Preparaty spawalnicze</div>
+      <div class="prod-desc" id="p15d">HYDROGLISS KONCENTRAT / ROZTWÓR – płyn anty-odpryskowy do spawania, BAŃKA Z KRANIKIEM – bańka 30L do przelewania płynu anty-odpryskowego, BUTELKA BMH8-500 i CZAJNIK – akcesoria aplikacyjne.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Czyściwa</div>
+      <div class="prod-name" id="p16n">Czyściwa i ściereczki przemysłowe</div>
+      <div class="prod-desc" id="p16d">EFFICAPS – mikrowłókna o dużej trwałości do profesjonalnego czyszczenia powierzchni przemysłowych i precyzyjnych.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Uszczelnianie i izolacja</div>
+      <div class="prod-name" id="p17n">Środki uszczelniające i izolacyjne</div>
+      <div class="prod-desc" id="p17d">HOT-ISOLATOR 7A – dwuścienne rury termokurczliwe z klejem, HYDROCIDE – środek zwiększający szczelność, przeciw powstawaniu grzybów i mchów, DE7C – środek do czyszczenia klimatyzacji.</div>
+    </div>
+
+    <div class="prod-card reveal">
+      <div class="prod-cat">Przemysł spożywczy</div>
+      <div class="prod-name" id="p18n">Preparaty dla przemysłu spożywczego</div>
+      <div class="prod-desc" id="p18d">ALIME 7 – środek smarujący i wiążący dla przemysłu spożywczego, CARTEFF – smar odporny na ekstremalne ciśnienia z atestem PZH HZ/D/2594/1/2009, CARLIM – specjalny smar do pras wyrobu granulatów.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BRANŻE -->
+<section id="branze">
+  <div class="reveal">
+    <div class="s-tag">Obsługiwane branże</div>
+    <h2 id="br-h">Chemia techniczna dla Twojej branży</h2>
+    <p class="s-desc" id="br-sub">Dobór preparatów chemii technicznej dla spawalnictwa, NDT, energetyki, utrzymania ruchu i budownictwa – w całej Polsce.</p>
+  </div>
+  <div class="branze-grid">
+    <div class="branza-card reveal">
+      <div class="branza-icon">🔩</div>
+      <div class="branza-name" id="b1n">Spawalnictwo</div>
+      <div class="branza-desc" id="b1d">Płyny anty-odpryskowe, preparaty do prac spawalniczych, środki czyszczące po spawaniu, odtleniacze do stali nierdzewnej.</div>
+    </div>
+    <div class="branza-card reveal">
+      <div class="branza-icon">🔬</div>
+      <div class="branza-name" id="b2n">Badania nieniszczące (NDT)</div>
+      <div class="branza-desc" id="b2d">Pełny asortyment do kontroli penetrantowej i magnetyczno-proszkowej – penetranty, wywoływacze, tła, zestawy.</div>
+    </div>
+    <div class="branza-card reveal">
+      <div class="branza-icon">🌊</div>
+      <div class="branza-name" id="b3n">Myjka ekologiczna</div>
+      <div class="branza-desc" id="b3d">Ekologiczne systemy biologicznego mycia części OCEAN WAVE – środki czyszczące i mikroorganizmy.</div>
+    </div>
+    <div class="branza-card reveal">
+      <div class="branza-icon">🏗️</div>
+      <div class="branza-name" id="b4n">Beton i budownictwo</div>
+      <div class="branza-desc" id="b4d">Środki separacyjne, anty-adhezyjne i czyszczące dla wytwórni betonu, przewoźników i branży budowlanej.</div>
+    </div>
+    <div class="branza-card reveal">
+      <div class="branza-icon">⚡</div>
+      <div class="branza-name" id="b5n">Energetyka</div>
+      <div class="branza-desc" id="b5d">Preparaty do eksploatacji urządzeń energetycznych, smary wysokotemperaturowe, środki konserwujące instalacje.</div>
+    </div>
+    <div class="branza-card reveal">
+      <div class="branza-icon">🔧</div>
+      <div class="branza-name" id="b6n">Utrzymanie ruchu</div>
+      <div class="branza-desc" id="b6d">Kompleksowe produkty dla służb UR – smary, oleje, penetranty, absorbenty, środki czyszczące i konserwujące.</div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+  <div class="reveal">
+    <div class="s-tag">Kontakt</div>
+    <h2 id="c-h">Zapytaj o chemię techniczną</h2>
+    <p class="s-desc" id="c-sub">Szukasz dystrybutora chemii technicznej 7d'Armor w Polsce? Napisz lub zadzwoń – doradzę, dobiorę produkt i przygotuję wycenę dla Twojej firmy.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-cards reveal">
+      <div class="contact-card">
+        <div class="cc-icon">📞</div>
+        <div>
+          <div class="cc-lbl">Telefon</div>
+          <div class="cc-val"><a href="tel:+48000000000" id="cc-phone">+48 000 000 000</a></div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">✉️</div>
+        <div>
+          <div class="cc-lbl">Email</div>
+          <div class="cc-val"><a href="mailto:jan@7darmor.pl" id="cc-email">jan@7darmor.pl</a></div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">📍</div>
+        <div>
+          <div class="cc-lbl">Obszar działania</div>
+          <div class="cc-val" id="cc-area">Warszawa i cała Polska</div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">🕐</div>
+        <div>
+          <div class="cc-lbl">Godziny kontaktu</div>
+          <div class="cc-val" id="cc-hours">Pon–Pt: 8:00–17:00</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <form class="contact-form" id="contactForm">
+        <div class="form-title">Wyślij zapytanie</div>
+        <div class="form-row">
+          <div class="fg"><label>Imię i nazwisko</label><input type="text" name="name" placeholder="Jan Kowalski" required></div>
+          <div class="fg"><label>Telefon</label><input type="tel" name="phone" placeholder="+48 000 000 000"></div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label>Email</label><input type="email" name="email" placeholder="jan@firma.pl" required></div>
+          <div class="fg"><label>Firma (opcjonalnie)</label><input type="text" name="company" placeholder="Nazwa firmy"></div>
+        </div>
+        <div class="fg">
+          <label>Temat</label>
+          <select name="subject">
+            <option value="">Wybierz temat</option>
+            <option>Zapytanie o produkt</option>
+            <option>Wycena zamówienia</option>
+            <option>Dobór preparatu</option>
+            <option>Współpraca handlowa</option>
+            <option>Inne</option>
+          </select>
+        </div>
+        <div class="fg"><label>Wiadomość</label><textarea name="message" placeholder="Opisz swoje potrzeby..." required></textarea></div>
+        <button type="submit" class="form-submit">Wyślij wiadomość</button>
+        <div class="form-ok" id="formOk">✓ Wiadomość wysłana. Odezwę się wkrótce!</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <span class="fbadge">7D</span>
+    <span class="fname">d'Armor</span>
+  </div>
+  <div class="footer-copy" id="footer-copy">© 2025 Jan Kowalski – Przedstawiciel Handlowy 7d'Armor Sp. z o.o. | Chemia techniczna Polska</div>
+  <div class="footer-links">
+    <a href="#">Polityka prywatności</a>
+    <a href="#">RODO</a>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.boxShadow=
+    window.scrollY>30?'0 3px 20px rgba(0,0,0,0.3)':'0 2px 12px rgba(0,0,0,0.25)';
+  updateActiveLink();
+});
+
+// Active nav link on scroll
+const sections=['o-mnie','produkty','branze','kontakt'];
+function updateActiveLink(){
+  const offset=100;
+  let current='';
+  sections.forEach(id=>{
+    const el=document.getElementById(id);
+    if(el && window.scrollY>=el.offsetTop-offset) current=id;
+  });
+  document.querySelectorAll('[data-section]').forEach(a=>{
+    a.classList.toggle('active', a.getAttribute('data-section')===current);
+  });
+  document.querySelectorAll('[data-mob]').forEach(a=>{
+    a.classList.toggle('active', a.getAttribute('data-mob')===current);
+  });
+}
+
+// Hamburger
+function toggleMenu(){
+  const m=document.getElementById('mobileMenu');
+  const h=document.getElementById('hamburger');
+  m.classList.toggle('open');
+  h.classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+}
+// Close on outside click
+document.addEventListener('click',e=>{
+  const m=document.getElementById('mobileMenu');
+  const h=document.getElementById('hamburger');
+  if(m.classList.contains('open')&&!m.contains(e.target)&&!h.contains(e.target)){
+    closeMenu();
+  }
+});
+
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('visible'),i*55);
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  // EmailJS tutaj
+  document.getElementById('formOk').style.display='block';
+  this.reset();
+  setTimeout(()=>document.getElementById('formOk').style.display='none',5000);
+});
+
+// Load from localStorage
+document.querySelectorAll('[id]').forEach(el=>{
+  const v=localStorage.getItem('7dav3_'+el.id);
+  if(v)el.innerHTML=v;
+});
+</script>
+</body>
+</html>

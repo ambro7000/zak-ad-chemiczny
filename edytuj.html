@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel edycji – 7d'Armor</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--red:#c8321a;--red-dark:#a0270f;--white:#fff;--off:#fafafa;--gray:#e8e8e8;--text:#1a1a1a;--muted:#666;}
+body{font-family:'Source Sans 3',sans-serif;background:var(--off);color:var(--text);min-height:100vh;}
+
+#login{min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--red);}
+.lbox{background:#fff;border-top:4px solid var(--red-dark);padding:2.5rem;width:360px;border-radius:2px;box-shadow:0 8px 40px rgba(0,0,0,0.2);}
+.llogo{font-family:'Rajdhani',sans-serif;font-size:1.5rem;font-weight:700;color:var(--red);letter-spacing:0.05em;text-transform:uppercase;margin-bottom:0.2rem;}
+.lsub{font-size:0.72rem;color:var(--muted);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:2rem;}
+.llbl{font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);font-weight:600;display:block;margin-bottom:0.35rem;}
+.linput{width:100%;padding:0.75rem 1rem;background:var(--off);border:1px solid var(--gray);font-family:'Source Sans 3',sans-serif;font-size:0.9rem;color:var(--text);outline:none;border-radius:2px;margin-bottom:1rem;transition:border-color 0.2s;}
+.linput:focus{border-color:var(--red);}
+.lbtn{width:100%;padding:0.85rem;background:var(--red);color:#fff;border:none;font-family:'Source Sans 3',sans-serif;font-size:0.85rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;border-radius:2px;transition:background 0.2s;}
+.lbtn:hover{background:var(--red-dark);}
+.lerr{color:var(--red);font-size:0.78rem;text-align:center;margin-top:0.7rem;display:none;}
+
+#panel{display:none;}
+
+.ph{background:var(--red);height:58px;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,0.2);}
+.phlogo{font-family:'Rajdhani',sans-serif;font-size:1.1rem;font-weight:700;color:#fff;letter-spacing:0.05em;text-transform:uppercase;}
+.phbtns{display:flex;gap:0.6rem;}
+.phb{padding:0.42rem 1rem;font-family:'Source Sans 3',sans-serif;font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.07em;cursor:pointer;border:none;border-radius:2px;transition:background 0.2s;}
+.phb-save{background:#fff;color:var(--red);}
+.phb-save:hover{background:rgba(255,255,255,0.88);}
+.phb-pre{background:transparent;border:1px solid rgba(255,255,255,0.35);color:rgba(255,255,255,0.85);text-decoration:none;display:flex;align-items:center;}
+.phb-pre:hover{border-color:#fff;color:#fff;}
+.phb-out{background:transparent;border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.5);}
+.phb-out:hover{border-color:rgba(255,255,255,0.4);color:rgba(255,255,255,0.8);}
+
+.pb{display:grid;grid-template-columns:190px 1fr;min-height:calc(100vh - 58px);}
+.sb{background:#fff;border-right:1px solid var(--gray);padding:1.2rem 0;}
+.sbs{font-size:0.6rem;text-transform:uppercase;letter-spacing:0.2em;color:#bbb;padding:0.4rem 1rem;margin-top:0.6rem;}
+.sbi{display:block;padding:0.58rem 1rem;font-size:0.82rem;color:var(--muted);cursor:pointer;border-left:2px solid transparent;transition:color 0.15s,border-color 0.15s,background 0.15s;}
+.sbi:hover{color:var(--text);background:var(--off);}
+.sbi.active{color:var(--red);border-left-color:var(--red);background:#fff5f4;}
+
+.pc{padding:1.8rem;overflow-y:auto;}
+.tp{display:none;}
+.tp.active{display:block;}
+.tph{font-family:'Rajdhani',sans-serif;font-size:1.2rem;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--text);margin-bottom:0.25rem;}
+.tpd{font-size:0.8rem;color:var(--muted);margin-bottom:1.8rem;}
+
+.fg{display:flex;flex-direction:column;gap:0.3rem;margin-bottom:1rem;max-width:660px;}
+.fg label{font-size:0.64rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);font-weight:600;}
+.fg input,.fg textarea{background:#fff;border:1px solid var(--gray);color:var(--text);padding:0.65rem 0.85rem;font-family:'Source Sans 3',sans-serif;font-size:0.88rem;outline:none;transition:border-color 0.2s;border-radius:2px;width:100%;}
+.fg input:focus,.fg textarea:focus{border-color:var(--red);}
+.fg textarea{resize:vertical;min-height:75px;}
+
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;max-width:660px;}
+.pb-block{background:#fff;border:1px solid var(--gray);border-left:3px solid var(--red);padding:1.1rem;margin-bottom:0.7rem;max-width:660px;border-radius:2px;}
+.pb-title{font-size:0.65rem;text-transform:uppercase;letter-spacing:0.15em;color:var(--red);font-weight:600;margin-bottom:0.7rem;}
+
+.toast{position:fixed;bottom:1.5rem;right:1.5rem;background:var(--red);color:#fff;padding:0.65rem 1.3rem;font-size:0.83rem;font-weight:600;border-radius:2px;opacity:0;transform:translateY(8px);transition:opacity 0.3s,transform 0.3s;z-index:999;}
+.toast.show{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<div id="login">
+  <div class="lbox">
+    <div class="llogo">7d'Armor</div>
+    <div class="lsub">Panel zarządzania stroną</div>
+    <label class="llbl">Hasło</label>
+    <input type="password" class="linput" id="pwd" placeholder="••••••••" onkeydown="if(event.key==='Enter')login()">
+    <button class="lbtn" onclick="login()">Zaloguj się</button>
+    <div class="lerr" id="err">Nieprawidłowe hasło</div>
+  </div>
+</div>
+
+<div id="panel">
+  <div class="ph">
+    <div class="phlogo">7d'Armor <span style="font-size:0.7rem;opacity:0.5;font-family:'Source Sans 3';font-weight:400;">/ Panel</span></div>
+    <div class="phbtns">
+      <a href="index.html" class="phb phb-pre" target="_blank">↗ Podgląd</a>
+      <button class="phb phb-save" onclick="saveAll()">Zapisz</button>
+      <button class="phb phb-out" onclick="logout()">Wyloguj</button>
+    </div>
+  </div>
+  <div class="pb">
+    <div class="sb">
+      <div class="sbs">Sekcje</div>
+      <div class="sbi active" onclick="show('hero',this)">🏠 Hero</div>
+      <div class="sbi" onclick="show('omnie',this)">👤 O mnie</div>
+      <div class="sbi" onclick="show('produkty',this)">📦 Produkty</div>
+      <div class="sbi" onclick="show('branze',this)">🏭 Branże</div>
+      <div class="sbi" onclick="show('kontakt',this)">📞 Kontakt</div>
+      <div class="sbs">Inne</div>
+      <div class="sbi" onclick="show('stopka',this)">📄 Stopka</div>
+    </div>
+    <div class="pc">
+
+      <!-- HERO -->
+      <div class="tp active" id="tp-hero">
+        <div class="tph">Hero</div>
+        <div class="tpd">Główna sekcja strony.</div>
+        <div class="fg"><label>Tag / odznaka</label><input data-k="hero-tag"></div>
+        <div class="fg"><label>Imię i nazwisko (HTML – możesz użyć &lt;br&gt;)</label><input data-k="hero-name"></div>
+        <div class="fg"><label>Rola / stanowisko</label><input data-k="hero-role"></div>
+        <div class="fg"><label>Opis</label><textarea data-k="hero-desc"></textarea></div>
+        <div class="fr">
+          <div class="fg"><label>Telefon (wyświetlany)</label><input data-k="hero-phone"></div>
+          <div class="fg"><label>Email (wyświetlany)</label><input data-k="hero-email"></div>
+        </div>
+      </div>
+
+      <!-- O MNIE -->
+      <div class="tp" id="tp-omnie">
+        <div class="tph">O mnie</div>
+        <div class="tpd">Sekcja z kartą kontaktową i opisem.</div>
+        <div class="fg"><label>Tytuł sekcji</label><input data-k="about-h"></div>
+        <div class="fg"><label>Podtytuł</label><input data-k="about-sub"></div>
+        <div class="fg"><label>Imię i nazwisko (karta)</label><input data-k="vc-name"></div>
+        <div class="fg"><label>Stanowisko (karta)</label><input data-k="vc-role"></div>
+        <div class="fg"><label>Obszar działania</label><input data-k="vc-area"></div>
+        <div class="fr">
+          <div class="fg"><label>Telefon (karta)</label><input data-k="vc-phone"></div>
+          <div class="fg"><label>Email (karta)</label><input data-k="vc-email"></div>
+        </div>
+        <div class="fg"><label>Akapit 1</label><textarea data-k="about-p1"></textarea></div>
+        <div class="fg"><label>Akapit 2</label><textarea data-k="about-p2"></textarea></div>
+        <div class="fg"><label>Akapit 3</label><textarea data-k="about-p3"></textarea></div>
+        <div class="fr"><div class="fg"><label>Liczba 1</label><input data-k="st-1"></div><div class="fg"><label>Opis 1</label><input data-k="st-1l"></div></div>
+        <div class="fr"><div class="fg"><label>Liczba 2</label><input data-k="st-2"></div><div class="fg"><label>Opis 2</label><input data-k="st-2l"></div></div>
+        <div class="fr"><div class="fg"><label>Liczba 3</label><input data-k="st-3"></div><div class="fg"><label>Opis 3</label><input data-k="st-3l"></div></div>
+        <div class="fr"><div class="fg"><label>Liczba 4</label><input data-k="st-4"></div><div class="fg"><label>Opis 4</label><input data-k="st-4l"></div></div>
+      </div>
+
+      <!-- PRODUKTY -->
+      <div class="tp" id="tp-produkty">
+        <div class="tph">Produkty</div>
+        <div class="tpd">Edytuj nazwy i opisy 17 grup produktów.</div>
+        <div class="fg"><label>Tytuł sekcji</label><input data-k="prod-h"></div>
+        <div class="fg"><label>Opis sekcji</label><textarea data-k="prod-sub"></textarea></div>
+        <div id="pfields"></div>
+      </div>
+
+      <!-- BRANŻE -->
+      <div class="tp" id="tp-branze">
+        <div class="tph">Branże</div>
+        <div class="tpd">Edytuj obszary specjalizacji.</div>
+        <div class="fg"><label>Tytuł sekcji</label><input data-k="br-h"></div>
+        <div class="fg"><label>Opis sekcji</label><textarea data-k="br-sub"></textarea></div>
+        <div id="bfields"></div>
+      </div>
+
+      <!-- KONTAKT -->
+      <div class="tp" id="tp-kontakt">
+        <div class="tph">Kontakt</div>
+        <div class="tpd">Dane kontaktowe widoczne na stronie.</div>
+        <div class="fg"><label>Tytuł sekcji</label><input data-k="c-h"></div>
+        <div class="fg"><label>Opis sekcji</label><textarea data-k="c-sub"></textarea></div>
+        <div class="fr">
+          <div class="fg"><label>Telefon</label><input data-k="cc-phone"></div>
+          <div class="fg"><label>Email</label><input data-k="cc-email"></div>
+        </div>
+        <div class="fg"><label>Obszar działania</label><input data-k="cc-area"></div>
+        <div class="fg"><label>Godziny</label><input data-k="cc-hours"></div>
+      </div>
+
+      <!-- STOPKA -->
+      <div class="tp" id="tp-stopka">
+        <div class="tph">Stopka</div>
+        <div class="tpd">Tekst copyright.</div>
+        <div class="fg"><label>Tekst</label><input data-k="footer-copy"></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">✓ Zapisano zmiany</div>
+
+<script>
+const PASS='armor2025',PFX='7dav3_';
+
+const prods=[
+  ['Preparaty do badań nieniszczących','p1n'],
+  ['Smary i oleje techniczne','p2n'],
+  ['Preparaty montażowe i przeciwzatarciowe','p3n'],
+  ['Środki odtłuszczające i czyszczące','p4n'],
+  ['Rozpuszczalniki techniczne','p5n'],
+  ['Środki pokrywające i antykorozyjne','p6n'],
+  ['Preparaty kwasowe i zmywacze','p7n'],
+  ['Kleje techniczne i uszczelniacze','p8n'],
+  ['Produkty do higieny rąk','p9n'],
+  ['Absorbenty i pochłaniacze','p10n'],
+  ['Środki specjalne i detekcja','p11n'],
+  ['Neutralizatory zapachów','p12n'],
+  ['Środki do higieny obiektów','p13n'],
+  ['Produkty do myjki OCEAN WAVE','p14n'],
+  ['Preparaty spawalnicze','p15n'],
+  ['Czyściwa i ściereczki przemysłowe','p16n'],
+  ['Środki uszczelniające i izolacyjne','p17n'],
+  ['Preparaty dla przemysłu spożywczego','p18n'],
+];
+
+const branze=[
+  ['Spawalnictwo','b1n','b1d'],
+  ['Badania nieniszczące (NDT)','b2n','b2d'],
+  ['Myjka ekologiczna','b3n','b3d'],
+  ['Beton i budownictwo','b4n','b4d'],
+  ['Energetyka','b5n','b5d'],
+  ['Utrzymanie ruchu','b6n','b6d'],
+];
+
+const pf=document.getElementById('pfields');
+prods.forEach(([name,nk],i)=>{
+  const dk=nk.replace('n','d');
+  pf.innerHTML+=`<div class="pb-block"><div class="pb-title">Produkt ${i+1} – ${name}</div>
+    <div class="fg"><label>Nazwa</label><input data-k="${nk}" placeholder="${name}"></div>
+    <div class="fg"><label>Opis</label><textarea data-k="${dk}"></textarea></div></div>`;
+});
+
+const bf=document.getElementById('bfields');
+branze.forEach(([name,nk,dk])=>{
+  bf.innerHTML+=`<div class="pb-block"><div class="pb-title">${name}</div>
+    <div class="fg"><label>Nazwa</label><input data-k="${nk}"></div>
+    <div class="fg"><label>Opis</label><textarea data-k="${dk}"></textarea></div></div>`;
+});
+
+function login(){
+  if(document.getElementById('pwd').value===PASS){
+    document.getElementById('login').style.display='none';
+    document.getElementById('panel').style.display='block';
+    load();
+  } else {
+    const e=document.getElementById('err');
+    e.style.display='block';
+    setTimeout(()=>e.style.display='none',2000);
+  }
+}
+function logout(){
+  document.getElementById('panel').style.display='none';
+  document.getElementById('login').style.display='flex';
+  document.getElementById('pwd').value='';
+}
+function show(n,el){
+  document.querySelectorAll('.tp').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.sbi').forEach(i=>i.classList.remove('active'));
+  document.getElementById('tp-'+n).classList.add('active');
+  el.classList.add('active');
+}
+function load(){
+  document.querySelectorAll('[data-k]').forEach(el=>{
+    const v=localStorage.getItem(PFX+el.getAttribute('data-k'));
+    if(v) el.tagName==='TEXTAREA'?el.value=v.replace(/<br\s*\/?>/gi,'\n'):el.value=v.replace(/<[^>]+>/g,'');
+  });
+}
+function saveAll(){
+  document.querySelectorAll('[data-k]').forEach(el=>{
+    if(el.value.trim()) localStorage.setItem(PFX+el.getAttribute('data-k'),el.value);
+  });
+  const t=document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2200);
+}
+document.getElementById('pwd').addEventListener('keydown',e=>{if(e.key==='Enter')login();});
+</script>
+</body>
+</html>
